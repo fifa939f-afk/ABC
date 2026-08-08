@@ -1,0 +1,5 @@
+local args = {
+	workspace:WaitForChild("VehicleSpawners"):WaitForChild("Podium"),
+	"Camry6"
+}
+game:GetService("ReplicatedStorage"):WaitForChild("__remotes"):WaitForChild("VehicleSpawnerService"):WaitForChild("SpawnVehicleFromSpawner"):InvokeServer(unpack(args))
